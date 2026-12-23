@@ -1,3 +1,21 @@
+<div align="center">
+
+# Sonic
+
+**A pure, minimal, open-source music player for Android — built with high priority for local device music, fast online search, playback, and offline downloads.**
+
+*Forked from [Mochy Music](https://github.com/realidkroo/mochy-music) by realidkroo · Maintained by [JishnuPG-tech](https://github.com/JishnuPG-tech)*
+
+</div>
+
+### Why Sonic?
+- **Local Music First:** Instant, 100% offline playback of your device's local audio (`MediaStore`), sorted newest-first with zero internet required.
+- **Minimal & Fast:** Streamlined Home screen (**Trending Now**, **Top Charts**, **New Releases**, **Top Playlists** via JioSaavn) and clean Library (**All**, **Downloads**, **Playlists**, **History**).
+- **Search & Download:** Search across **JioSaavn** and **YouTube Music**, stream seamlessly, or download tracks for offline listening.
+- **Private & Free:** Open source (GPL-3.0), zero ads, zero paywalls, and no telemetry.
+
+---
+
 <img width="1799" height="927" alt="Frame 420" src="https://github.com/user-attachments/assets/27c15815-ac02-4785-99b8-9dc9d7ffd4a2" />
 
 <div align="center">
