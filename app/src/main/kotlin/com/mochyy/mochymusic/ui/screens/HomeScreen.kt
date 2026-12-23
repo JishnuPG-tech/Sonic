@@ -732,7 +732,7 @@ fun HomeScreen(
     // keeplistening stays null until the first local load lands, and right after a launch home shows its bones through the intro and reveals its content after
     val launchHold = rememberLaunchHold()
     ReportLaunchHomeComposed()
-    val isFirstLoad = isLoading || keepListening == null || launchHold
+    val isFirstLoad = isLoading || keepListening == null || launchHold || jioSaavnSections.isEmpty()
     val revealSeen = rememberRevealSeenState()
 
     val startListeningGridState = rememberTrackGridState()

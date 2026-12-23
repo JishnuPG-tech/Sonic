@@ -78,7 +78,7 @@ internal suspend fun loadDeviceAudioSongs(context: Context): List<Song> = withCo
                 }
 
                 val songEntity = SongEntity(
-                    id = "device_local_$mediaId",
+                    id = "LOCAL_device_$mediaId",
                     title = title,
                     duration = (durationMs / 1000L).toInt().coerceAtLeast(0),
                     thumbnailUrl = albumArtUri,
